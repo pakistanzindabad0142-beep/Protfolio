@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Taha Shabbir, web developer.">
+    <title>Taha Shabbir | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar container">
+            <a href="#home" class="logo">Taha<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-btn">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero container" id="home">
+            <div class="hero-content">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Taha Shabbir</span></h1>
+
+                <h2>I'm a <span id="typing">Web Developer</span></h2>
+
+                <p class="hero-description">
+                    I create modern, responsive and user-friendly
+                    websites using HTML, CSS and JavaScript.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="profile-circle">TS</div>
+                <h3>Taha Shabbir</h3>
+                <p>Web Developer</p>
+                <div class="availability">● Available for Projects</div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section container" id="about">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-content">
+                <div>
+                    <h3>I'm a passionate Web Developer.</h3>
+                    <p>
+                        I am interested in web development and creating
+                        attractive, responsive websites. I enjoy learning
+                        new technologies and building useful digital
+                        experiences.
+                    </p>
+                    <p>
+                        My goal is to develop websites that are simple,
+                        professional and easy to use.
+                    </p>
+                    <a href="#contact" class="btn primary-btn">
+                        Let's Work Together
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section container" id="skills">
+            <p class="section-label">WHAT I KNOW</p>
+            <h2 class="section-title">My <span>Skills</span></h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span>HTML5</span>
+                    <p>Website Structure</p>
+                </div>
+                <div class="skill-card">
+                    <span>CSS3</span>
+                    <p>Website Styling</p>
+                </div>
+                <div class="skill-card">
+                    <span>JavaScript</span>
+                    <p>Website Functionality</p>
+                </div>
+                <div class="skill-card">
+                    <span>Bootstrap</span>
+                    <p>Responsive Design</p>
+                </div>
+                <div class="skill-card">
+                    <span>PHP</span>
+                    <p>Backend Basics</p>
+                </div>
+                <div class="skill-card">
+                    <span>MySQL</span>
+                    <p>Database Basics</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section container" id="projects">
+            <p class="section-label">MY RECENT WORK</p>
+            <h2 class="section-title">My <span>Projects</span></h2>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">01</div>
+                    <div class="project-info">
+                        <h3>Todo Application</h3>
+                        <p>A task management website to organize daily work.</p>
+                        <span>HTML • CSS • JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">02</div>
+                    <div class="project-info">
+                        <h3>Developer Portfolio</h3>
+                        <p>A personal website to showcase skills and projects.</p>
+                        <span>HTML • CSS • JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">03</div>
+                    <div class="project-info">
+                        <h3>Freelance Hub</h3>
+                        <p>A marketplace concept for freelancers and clients.</p>
+                        <span>Web Development</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section container" id="contact">
+            <p class="section-label">GET IN TOUCH</p>
+            <h2 class="section-title">Contact <span>Me</span></h2>
+
+            <div class="contact-box">
+                <h3>Let's work together!</h3>
+                <p>Have a project or opportunity? Send me a message.</p>
+
+                <form id="contactForm">
+                    <input type="text" id="name"
+                        placeholder="Your Name" required>
+
+                    <input type="email" id="email"
+                        placeholder="Your Email" required>
+
+                    <textarea id="message"
+                        placeholder="Your Message" rows="5" required></textarea>
+
+                    <button type="submit" class="btn primary-btn">
+                        Send Message
+                    </button>
+                    <p id="formStatus" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Taha Shabbir. All Rights Reserved.</p>
+        <p>Designed with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
